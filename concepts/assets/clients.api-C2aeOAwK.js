@@ -1,0 +1,1 @@
+import{r as t}from"./http-BfPfpc4s.js";const o=e=>t("/my/clients"),i=e=>t("/my/clients",{method:"POST",body:e}),l=(e,s)=>t(`/my/clients/${encodeURIComponent(e)}`,{method:"PATCH",body:s}),c=()=>t("/clients/overview");export{i as a,c,o as l,l as u};
