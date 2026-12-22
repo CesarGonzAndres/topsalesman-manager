@@ -1,0 +1,1 @@
+const e={conexion:{label:"Conexión",hint:"Generar confianza y acordar de qué se va a hablar."},diagnostico:{label:"Diagnóstico",hint:"Entender el problema del cliente y lo que le cuesta."},cierre:{label:"Cierre",hint:"Proponer una solución y acordar el siguiente paso."}};export{e as S};
