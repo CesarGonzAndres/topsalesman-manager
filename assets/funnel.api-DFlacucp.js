@@ -1,0 +1,1 @@
+import{r as e}from"./http-DgjjsWV9.js";const t=n=>e("/my/funnel"),o=n=>e("/my/funnel",{method:"PUT",body:n}),l=()=>e("/funnel/team"),m=n=>e("/funnel/import",{method:"POST",body:{csv:n}});export{l as f,t as g,m as i,o as s};
