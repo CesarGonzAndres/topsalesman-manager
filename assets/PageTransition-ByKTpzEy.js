@@ -1,0 +1,1 @@
+import{j as t}from"./index-Brmf2IFL.js";import{m as o}from"./proxy-BUF_RYwB.js";const s=({children:i})=>t.jsx(o.div,{initial:{opacity:0,y:10},animate:{opacity:1,y:0},transition:{duration:.35,ease:[.2,.8,.2,1]},children:i});export{s as P};
