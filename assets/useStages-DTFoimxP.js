@@ -1,1 +1,0 @@
-import{a as e}from"./react-DBb1UinR.js";import{S as r}from"./index-DVEW1dl1.js";import{s,A as a,g as o}from"./http-BDznaAsN.js";function u(){return e.useSyncExternalStore(s,()=>o()?a:r,()=>r)}export{u};
