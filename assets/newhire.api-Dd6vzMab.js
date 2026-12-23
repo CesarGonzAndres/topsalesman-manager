@@ -1,0 +1,1 @@
+import{r as t}from"./http-BDznaAsN.js";const a=e=>t("/my/start"),o=()=>t("/newhires"),n=(e,s)=>t(`/sellers/${encodeURIComponent(e)}/start-date`,{method:"PATCH",body:{start_date:s||null}});export{a as g,o as n,n as s};
