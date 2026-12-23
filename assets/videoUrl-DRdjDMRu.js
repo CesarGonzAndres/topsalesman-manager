@@ -1,0 +1,1 @@
+const o=/(^|\.)(example\.(com|org|net)|localhost|invalid|test)$/i;function n(e){try{const t=new URL(String(e));return/^https?:$/.test(t.protocol)&&!o.test(t.hostname)&&t.hostname.includes(".")}catch{return!1}}export{n as i};
