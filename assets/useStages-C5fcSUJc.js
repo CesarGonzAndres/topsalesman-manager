@@ -1,0 +1,1 @@
+import{a as e}from"./react-UJ4IdMTz.js";import{x as r}from"./index-C60mjD8r.js";import{s,A as a,g as o}from"./http-Bm9YUE3e.js";function A(){return e.useSyncExternalStore(s,()=>o()?a:r,()=>r)}export{A as u};

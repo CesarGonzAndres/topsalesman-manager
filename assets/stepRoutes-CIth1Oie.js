@@ -1,0 +1,1 @@
+const e={survey_first:"/my-week",survey_3:"/my-week",path_started:"/learning",starter_3:"/practice",starter_6:"/practice",starter_ready:"/practice",client_first:"/my-clients",funnel_2w:"/my-week",agreement_done:"/my-day",focus_applied:"/plan",first_sale:"/my-clients",badge_first:"/certification"};export{e as T};
