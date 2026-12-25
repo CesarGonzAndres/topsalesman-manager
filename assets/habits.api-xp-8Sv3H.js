@@ -1,0 +1,1 @@
+import{r as s}from"./http-D1wlrBpZ.js";const o=()=>s("/habits/me"),n=e=>s("/habits/plan",{method:"PUT",body:e}),b=e=>s("/habits/debrief",{method:"POST",body:e}),i=(e,t)=>s(`/habits/debrief/${encodeURIComponent(e)}`,{method:"PATCH",body:{change:t}});export{i as a,n as b,o as g,b as s};
