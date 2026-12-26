@@ -1,0 +1,1 @@
+import{j as a}from"./react-UJ4IdMTz.js";import{a4 as r}from"./index-BwDL3U01.js";function e(){return a.jsxs("span",{children:[r[0],a.jsx("span",{className:"brand-accent",children:r[1]})]})}export{e as B};

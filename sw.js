@@ -1,4 +1,4 @@
-// Service worker de TopSalesman: recibe los avisos (push) y abre la app cuando la persona toca uno.
+// Service worker de TopPerforma: recibe los avisos (push) y abre la app cuando la persona toca uno.
 // A propósito NO guarda páginas ni datos en caché: así nadie ve una versión vieja tras una actualización, y no se queda información en el teléfono.
 // Por eso la app no funciona sin conexión.
 self.addEventListener("install", () => self.skipWaiting());
@@ -8,7 +8,7 @@ self.addEventListener("push", (event) => {
   let d = {};
   try { d = event.data ? event.data.json() : {}; } catch { d = {}; }
   // Texto genérico: el servidor nunca manda nombres ni cifras, y aquí tampoco se agregan.
-  const title = String(d.title || "TopSalesman").slice(0, 60);
+  const title = String(d.title || "TopPerforma").slice(0, 60);
   event.waitUntil(self.registration.showNotification(title, {
     body: String(d.body || "Tienes algo pendiente.").slice(0, 120),
     tag: d.tag || "topsalesman",       // una notificación por tipo: no se apilan
