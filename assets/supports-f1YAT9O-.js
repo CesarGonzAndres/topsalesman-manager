@@ -1,0 +1,1 @@
+import{t as a}from"./index-BlResf5L.js";const o={practice:a("Práctica con el coach"),video:a("Video"),accompaniment:a("Acompañar una llamada"),feedback:a("Retroalimentación"),other:a("Otro")};export{o as S};
